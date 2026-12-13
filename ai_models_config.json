@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "last_updated": "2026-12-06",
+  "version": 19,
+  "last_updated": "2026-12-13",
   "default_provider": "GROQ",
   "providers": {
     "GROQ": {
